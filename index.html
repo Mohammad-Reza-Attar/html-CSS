@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کوئرا لیست | صفحه اصلی</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2c7ef8",
+            },
+          },
+        },
+      };
+    </script>
+
+    <link rel="stylesheet" href="src/style.css" />
+  </head>
+  <!-- Remove the codes inside body -->
+  <body class="mx-auto overflow-x-hidden dark:bg-[#040810]">
+    <header
+      class="flex justify-between p-5 lg:px-11 lg:w-[90%] md:mx-auto shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none dark:bg-[#060C18]"
+    >
+      <!-- منو موبایل -->
+      <img
+        src="./src/assets/icons/menu.svg"
+        alt="manu"
+        class="size-8 md:hidden dark:hidden"
+      />
+      <img
+        src="./src/assets/icons/menu-dark.svg"
+        alt="manu"
+        class="size-8 hidden dark:block dark:md:hidden"
+      />
+
+      <!-- لوگو و لینک‌ها -->
+      <div class="flex items-center">
+        <a href="/" class="text-xl font-semibold dark:text-white">کوئرا لیست</a>
+
+        <ul
+          class="hidden md:flex mr-14 md:mr-10 lg:mr-14 w-[349px] justify-between"
+        >
+          <li>
+            <a
+              href="/"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a
+              href="./src/pages/about.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >درباره ما</a
+            >
+          </li>
+          <li>
+            <a
+              href="./src/pages/contact.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >ارتباط با ما</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- دکمه‌ها -->
+      <div class="hidden md:flex items-center relative">
+        <button
+          class="ml-4 bg-[var(--primary)] px-6 py-2 rounded-md text-white cursor-pointer"
+        >
+          ورود به اپلیکیشن
+        </button>
+
+        <a
+          href="#popup"
+          class="border border-[#E3E3E3] dark:border-[#2F3132] p-2 rounded-sm"
+        >
+          <img
+            src="./src/assets/icons/toggle-theme.svg"
+            alt="darkmod"
+            class="border-[#000000] dark:hidden"
+          />
+          <img
+            src="./src/assets/icons/moon.svg"
+            alt="darkmod"
+            class="border-[#000000] hidden dark:block"
+          />
+        </a>
+
+        <!-- پاپ‌آپ -->
+        <div
+          id="popup"
+          class="hidden target:block absolute top-12 left-0 z-10 border border-[#EBEDEF] rounded-lg bg-white w-[240px] p-[22px] shadow-lg dark:bg-[#0B192D] dark:border-[#293242]"
+        >
+          <button
+            class="flex gap-2 items-center mb-4 cursor-pointer"
+            id="light-mode"
+          >
+            <img
+              src="./src/assets//icons/lightmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت روشن</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center my-4 cursor-pointer"
+            id="dark-mode"
+          >
+            <img
+              src="./src/assets//icons/darkmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت تاریک</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center mt-4 cursor-pointer"
+            id="system-mode"
+          >
+            <img
+              src="./src/assets//icons/toggle-theme.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">پیروی از دستگاه</p>
+          </button>
+        </div>
+        <!--پاپ آپ بسته شد-->
+      </div>
+
+      <!-- جای خالی در موبایل -->
+      <div class="md:hidden"></div>
+    </header>
+    <main>
+      <section
+        class="relative bg-gradient-to-b from-[#EBF3FF] to-[#FFFFFF] h-[100%] overflow-hidden dark:bg-gradient-to-b dark:from-[#0267FF]/20 dark:to-[#1A202C00]"
+      >
+        <img
+          src="./src/assets/icons/star.svg"
+          alt="star"
+          class="absolute top-[60px] right-14 lg:right-80 dark:hidden"
+        />
+        <img
+          src="./src/assets/icons/star-dark.svg"
+          alt="star"
+          class="absolute top-[60px] right-14 lg:right-80 hidden dark:block"
+        />
+        <div class="flex flex-col justify-center items-center pt-28">
+          <h1
+            class="text-2xl font-normal mb-4 text-[#141414] z-10 lg:text-4xl dark:text-white"
+          >
+            تمرکز رو وارد زندگیت کن
+          </h1>
+          <h2 class="text-3xl font-bold z-10 lg:text-6xl dark:text-white">
+            به سمت اهدافت اوج بگیر
+          </h2>
+          <img
+            src="./src/assets/icons/line.svg"
+            alt="line"
+            class="w-28 mt-2 rotate-2 lg:rotate-0 lg:mt-7 z-10 lg:w-72"
+          />
+          <p
+            class="text-center text-xs mt-16 z-10 md:max-w-[750px] md:text-lg mx-5 dark:text-white"
+          >
+            زمان در یک روز برای ما محدود است، اما مهمترین کار این است که چگونه
+            از آن استفاده می‌کنیم. با اپلیکیشن کوییرا لیست، زمان خود را با هدف و
+            برنامه‌ریزی موثر سپری کنید."
+          </p>
+        </div>
+        <img
+          src="./src/assets/icons/star.svg"
+          alt="star"
+          class="absolute top-[235px] left-16 z-10 lg:left-48 lg:top-[270px] dark:hidden"
+        />
+        <img
+          src="./src/assets/icons/star-dark.svg"
+          alt="star"
+          class="absolute top-[235px] left-16 z-10 lg:left-48 lg:top-[270px] hidden dark:block"
+        />
+        <div
+          class="bg-gradient-to-b from-[#E0EDFF] to-[#EFEBFF00] size-[280px] lg:size-[460px] rounded-full absolute -left-32 top-7 lg:left-6 lg:top-8 dark:hidden"
+        ></div>
+        <div
+          class="bg-gradient-to-b from-[#EBEBFB] to-[#EFEBFF00] size-[280px] lg:size-[460px] rounded-full absolute -right-20 top-32 lg:top-44 lg:-right-8 dark:hidden"
+        ></div>
+        <div class="flex justify-center gap-4 mt-10">
+          <button
+            class="bg-primary py-3 px-9 rounded-lg text-xs md:text-base text-white font-semibold cursor-pointer z-10"
+          >
+            ورود به اپلیکیشن
+          </button>
+          <button
+            class="bg-[#EBF3FE] py-3 px-14 md:px-16 rounded-lg text-sm md:text-base text-primary font-semibold cursor-pointer z-10 dark:bg-[#122549] dark:text-white"
+          >
+            درباره ما
+          </button>
+        </div>
+        <div class="flex justify-center mt-10 lg:mt-16">
+          <img
+            src="./src/assets/images/app-web-primary-light.png"
+            alt="web-app"
+            class="w-[90%] md:w-[80%] dark:hidden"
+          />
+          <img
+            src="./src/assets/images/app-web-primary-dark.png"
+            alt="web-app"
+            class="w-[90%] md:w-[80%] hidden dark:block"
+          />
+        </div>
+      </section>
+      <section class="lg:mt-40">
+        <div class="flex mx-auto flex-col items-center mt-10 max-w-[540px]">
+          <h3
+            class="text-xl md:text-4xl font-semibold mb-2 md:mb-6 dark:text-white"
+          >
+            ویژگی‌های اپلیکیشن کوئرالیست
+          </h3>
+          <p class="text-center text-xs md:text-lg dark:text-white">
+            ما توی تیم کوئرا لیست بر اساس بازخوردهای شما و جدیدترین ترندهای
+            بازار همواره در تلاشیم تا بهترین تجربه کاربری رو براتون به ارمغان
+            بیاریم.
+          </p>
+        </div>
+        <div
+          class="grid grid-cols-2 grid-rows-2 md:grid-cols-4 md:grid-rows-1 sm:mx-auto md:mx-5 lg:mx-auto gap-4 lg:gap-6 mx-4 mt-8 sm:max-w-[80%] md:max-w-[1120px]"
+        >
+          <div
+            class="flex flex-col items-center border border-[#F5F6F8] rounded-3xl py-3 px-3 lg:py-8 lg:px-10 dark:bg-[#0B192D] dark:border-none"
+          >
+            <div
+              class="bg-[#F5FBFF] p-4 md:p-5 rounded-full dark:bg-[#D4DEE814]"
+            >
+              <img
+                src="./src/assets/icons/brush.svg"
+                alt="brush"
+                class="size-4 md:size-6 dark:hidden"
+              />
+              <img
+                src="./src/assets/icons/brush-dark.svg"
+                alt="brush"
+                class="size-4 md:size-6 hidden dark:block"
+              />
+            </div>
+            <p
+              class="text-xs md:text-sm lg:text-xl font-bold mt-3 dark:text-white"
+            >
+              رابط کاربری جذاب
+            </p>
+            <p
+              class="text-center text-[#444749] text-[10px] md:text-xs lg:text-sm/[30px] mt-3 dark:text-[#F0F0F0]"
+            >
+              اگه از سردرگمی و بی برنامگی خسته شدی این اپلیکیشن مخصوص خودته!
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center border border-[#F5F6F8] rounded-3xl py-3 px-3 lg:py-8 lg:px-8 dark:bg-[#0B192D] dark:border-none"
+          >
+            <div
+              class="bg-[#F5FBFF] p-4 md:p-5 rounded-full dark:bg-[#D4DEE814]"
+            >
+              <img
+                src="./src/assets/icons/category.svg"
+                alt="category"
+                class="size-4 md:size-6 dark:hidden"
+              />
+              <img
+                src="./src/assets/icons/category-dark.svg"
+                alt="category"
+                class="size-4 md:size-6 hidden dark:block"
+              />
+            </div>
+            <p
+              class="text-center text-xs md:text-sm lg:text-xl font-bold mt-3 dark:text-white"
+            >
+              قابلیت دسته‌بندی کارها
+            </p>
+            <p
+              class="text-center text-[#444749] text-[10px] md:text-xs lg:text-sm/[30px] mt-3 dark:text-[#F0F0F0]"
+            >
+              اگه از سردرگمی و بی برنامگی خسته شدی این اپلیکیشن مخصوص خودته!
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center border border-[#F5F6F8] rounded-3xl py-3 px-3 lg:py-8 lg:px-10 dark:bg-[#0B192D] dark:border-none"
+          >
+            <div
+              class="bg-[#F5FBFF] p-4 md:p-5 rounded-full dark:bg-[#D4DEE814]"
+            >
+              <img
+                src="./src/assets/icons/location-tick.svg"
+                alt="location"
+                class="size-4 md:size-6 dark:hidden"
+              />
+              <img
+                src="./src/assets/icons/location-tick-dark.svg"
+                alt="location"
+                class="size-4 md:size-6 hidden dark:block"
+              />
+            </div>
+            <p
+              class="text-xs md:text-sm lg:text-xl font-bold mt-3 dark:text-white"
+            >
+              دسترسی آسان
+            </p>
+            <p
+              class="text-center text-[#444749] text-[10px] md:text-xs lg:text-sm/[30px] mt-3 dark:text-[#F0F0F0]"
+            >
+              اگه از سردرگمی و بی برنامگی خسته شدی این اپلیکیشن مخصوص خودته!
+            </p>
+          </div>
+          <div
+            class="flex flex-col items-center border border-[#F5F6F8] rounded-3xl py-3 px-3 lg:py-8 lg:px-10 dark:bg-[#0B192D] dark:border-none"
+          >
+            <div
+              class="bg-[#F5FBFF] p-4 md:p-5 rounded-full dark:bg-[#D4DEE814]"
+            >
+              <img
+                src="./src/assets/icons/user-tag.svg"
+                alt="user"
+                class="size-4 md:size-6 dark:hidden"
+              />
+              <img
+                src="./src/assets/icons/user-tag-dark.svg"
+                alt="user"
+                class="size-4 md:size-6 hidden dark:block"
+              />
+            </div>
+            <p
+              class="text-xs md:text-sm lg:text-xl font-bold mt-3 dark:text-white"
+            >
+              پشتیبانی آنلاین
+            </p>
+            <p
+              class="text-center text-[#444749] text-[10px] md:text-xs lg:text-sm/[30px] mt-3 dark:text-[#F0F0F0]"
+            >
+              اگه از سردرگمی و بی برنامگی خسته شدی این اپلیکیشن مخصوص خودته!
+            </p>
+          </div>
+        </div>
+      </section>
+      <section
+        class="lg:flex items-center lg:max-w-[80%] xl:max-w-[1120px] lg:mx-auto lg:mt-20 lg:gap-5"
+      >
+        <div
+          class="flex flex-col items-center lg:items-start px-5 lg:max-w-[50%]"
+        >
+          <div class="mt-10">
+            <p
+              class="text-[10px] sm:text-xs text-[#444749] lg:text-lg text-center lg:text-start dark:text-white"
+            >
+              اپلیکیشن اندروید و IOS
+            </p>
+            <h4
+              class="text-xl sm:text-2xl lg:text-4xl font-semibold mt-2 dark:text-white"
+            >
+              دانلود اپلیکیشن
+            </h4>
+          </div>
+          <div class="mt-5">
+            <img
+              src="./src/assets/images/app-mobile-small-light.png"
+              alt="mobile-app"
+              class="lg:hidden dark:hidden"
+            />
+            <img
+              src="./src/assets/images/app-mobile-small-dark.png"
+              alt="mobile-app"
+              class="hidden dark:block dark:lg:hidden"
+            />
+          </div>
+          <p
+            class="text-center text-[#444749] lg:text-start text-[10px] sm:text-sm lg:text-lg mt-5 lg:ml-12 dark:text-[#E6E6E6]"
+          >
+            کاربران اندروید می‌توانند اپلیکیشن کوئرالیست را از استورهای معتبر
+            اندروید دانلود نمایند. همچنین کاربران سیستم عامل اپل علاوه بر دانلود
+            نرم‌افزار از اپل‌استور می‌توانند از نسخه مبتنی بر وب آن استفاده
+            نمایند.<br />
+            همچنین کاربران سیستم عامل اپل علاوه بر دانلود نرم‌افزار از اپل‌استور
+            می‌توانند از نسخه مبتنی بر وب آن استفاده نمایند.
+          </p>
+          <button
+            class="flex items-center gap-3 cursor-pointer text-primary font-semibold mt-5 xl:mt-14"
+          >
+            ورود به اپلیکیشن
+            <img
+              src="./src/assets/icons/arrow-right.svg"
+              alt="arrow"
+              class="size-6"
+            />
+          </button>
+        </div>
+        <div>
+          <div class="relative">
+            <img
+              src="./src/assets/images/app-web-light.png"
+              alt="app-web"
+              class="hidden lg:block dark:hidden"
+            />
+            <img
+              src="./src/assets/images/app-web-dark.png"
+              alt="app-web"
+              class="hidden dark:lg:block"
+            />
+            <div class="absolute top-8 right-16">
+              <img
+                src="./src/assets/images/app-mobile-light.png"
+                alt="app-mobile"
+                class="hidden lg:block lg:max-w-[150px] xl:max-w-[100%] dark:hidden"
+              />
+              <img
+                src="./src/assets/images/app-mobile-dark.png"
+                alt="app-mobile"
+                class="hidden lg:max-w-[150px] xl:max-w-[100%] dark:lg:block"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="overflow-hidden">
+        <div
+          class="flex flex-col items-center px-6 lg:max-w-[550px] lg:mx-auto mt-10 lg:mt-32 mb-5"
+        >
+          <h5 class="text-xl lg:text-[40px] font-semibold dark:text-white">
+            نظرات کاربران
+          </h5>
+          <p
+            class="text-center text-[10px] lg:text-lg lg:mt-5 lg:mb-10 dark:text-white"
+          >
+            بیش از یک دهه است که کوئرا لیست به مردم در سراسر جهان کمک می‌کند تا
+            سازماندهی شوند و به اهداف خود برسند.
+          </p>
+        </div>
+
+        <!-- desktop card -->
+        <div
+          class="hidden lg:block bg-gradient-to-b from-[#EBEBFB] to-[#EFEBFF00] size-[452px] rounded-full absolute -left-[152px] top-[2560px] -z-10 dark:hidden"
+        ></div>
+        <div
+          class="hidden lg:block bg-gradient-to-b from-[#EBEBFB] to-[#EFEBFF00] size-[452px] rounded-full absolute -right-10 top-[3174] -z-10 dark:hidden"
+        ></div>
+        <div
+          class="flex lg:grid lg:grid-cols-3 lg:auto-rows-[13px] justify-center overflow-hidden gap-4 mx-auto max-w-[1120px] pb-1 z-10"
+        >
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-12 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user1.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-9 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user2.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که سریع تر باشیم
+            </p>
+          </div>
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-12 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user3.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-12 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user5.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-9 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user4.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که سریع تر باشیم
+            </p>
+          </div>
+          <div
+            class="hidden lg:block bg-white shadow-sm p-6 lg:px-9 max-w-[258px] lg:max-w-[100%] rounded-2xl row-span-9 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-start gap-3">
+              <img
+                src="./src/assets/images/user6.png"
+                alt="user"
+                class="object-cover size-12 lg:size-[68px]"
+              />
+              <div>
+                <p class="text-sm lg:text-base font-bold dark:text-white">
+                  رویا ملکی
+                </p>
+                <p class="text-xs lg:text-sm dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p
+              class="text-xs lg:text-base text-[#444749] font-light mt-5 dark:text-[#E6E6E6]"
+            >
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که سریع تر باشیم
+            </p>
+          </div>
+
+          <!-- mobile card -->
+          <div
+            class="lg:hidden shadow-sm p-6 max-w-[258px] rounded-2xl shrink-0 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-center gap-3 -mr-3">
+              <img
+                src="./src/assets/images/user5.png"
+                alt="user"
+                class="object-cover size-12"
+              />
+              <div>
+                <p class="text-sm font-bold dark:text-white">علی ملکی</p>
+                <p class="text-xs dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p class="text-xs font-light mt-5 dark:text-[#E6E6E6]">
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+          <div
+            class="lg:hidden shadow-sm p-6 max-w-[258px] rounded-2xl shrink-0 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-center gap-3 -mr-3">
+              <img
+                src="./src/assets/images/user5.png"
+                alt="user"
+                class="size-12"
+              />
+              <div>
+                <p class="text-sm font-bold dark:text-white">علی ملکی</p>
+                <p class="text-xs dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p class="text-xs font-light mt-5 dark:text-[#E6E6E6]">
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+          <div
+            class="lg:hidden shadow-sm p-6 max-w-[258px] rounded-2xl shrink-0 dark:bg-[#0B192D]"
+          >
+            <div class="flex items-center justify-center gap-3 -mr-3">
+              <img
+                src="./src/assets/images/user5.png"
+                alt="user"
+                class="size-12"
+              />
+              <div>
+                <p class="text-sm font-bold dark:text-white">علی ملکی</p>
+                <p class="text-xs dark:text-[#E6E6E6]">
+                  مهندس نرم افزار دیجی‌کالا
+                </p>
+              </div>
+            </div>
+            <p class="text-xs font-light mt-5 dark:text-[#E6E6E6]">
+              تجربه من با کوئرا لیست زندگی من رو تغییر داده است. من از دنیایی
+              اومدم که همه چیز من در اکسل بود. استفاده از کوئرا لیست به ما این
+              امکان رو می‌دهد که باهوش‌تر، سریع‌تر و سازمان دهی شده تر زندگی
+              کنیم و هم چینین همه چیز به گونه‌ای ساده تنظیم شده و میتونیم از
+              یکپارچگی اطلاعات و دیتاها لذت ببریم.
+            </p>
+          </div>
+        </div>
+        <div class="flex justify-center gap-4 mt-5 lg:mt-8">
+          <button
+            class="cursor-pointer border border-[#E3E6E8] size-8 md:size-10 flex justify-center rounded-md dark:bg-[#0B192D] dark:border-[#293242]"
+          >
+            <img
+              src="./src/assets/icons/Vector (right).svg"
+              alt=""
+              class="w-[7px] md:w-2 dark:hidden"
+            />
+            <img
+              src="./src/assets/icons/Arrow-right-dark.svg"
+              alt=""
+              class="w-[7px] md:w-2 hidden dark:block"
+            />
+          </button>
+          <button
+            class="cursor-pointer border border-[#E3E6E8] size-8 md:size-10 flex justify-center rounded-md dark:bg-[#0B192D] dark:border-[#293242]"
+          >
+            <img
+              src="./src/assets/icons/Vector (left).svg"
+              alt=""
+              class="w-[7px] md:w-2 dark:hidden"
+            />
+            <img
+              src="./src/assets/icons/Arrow-left-dark.svg"
+              alt=""
+              class="w-[7px] md:w-2 hidden dark:block"
+            />
+          </button>
+        </div>
+      </section>
+
+      <!-- footer -->
+      <footer class="mt-14 max-w-[90%] mx-auto">
+        <div
+          class="flex justify-center items-center gap-4 max-w-[573px] mx-auto"
+        >
+          <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+          <span class="text-base font-semibold text-[#141414] dark:text-white"
+            >کوئرا لیست</span
+          >
+          <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+        </div>
+
+        <!-- moblie fotter -->
+        <div class="md:hidden">
+          <div class="mt-8 px-2 max-w-[328px] mx-auto">
+            <p class="text-sm sm:text-center font-bold dark:text-white">
+              با ما در ارتباط باش
+            </p>
+            <p class="text-[12px] sm:text-center mt-3 dark:text-white">
+              اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر
+              بشی.
+            </p>
+          </div>
+          <form
+            class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+          >
+            <input
+              type="email"
+              placeholder="ایمیل"
+              class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+            />
+            <button
+              type="submit"
+              class="bg-primary text-white px-4 my-1 rounded-lg"
+            >
+              ارسال
+            </button>
+          </form>
+          <div class="flex justify-center items-center mt-8 gap-4">
+            <div
+              class="flex flex-col items-center max-w-[156px] sm:max-w-[50%] border border-[#F5F6F8] p-6 sm: rounded-2xl dark:border-none dark:bg-[#081021]"
+            >
+              <div class="bg-[#F5FBFF] p-3 rounded-full mb-5 dark:bg-[#1B293C]">
+                <img
+                  src="./src/assets/icons/map-mobile.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="./src/assets/icons/map-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <address
+                class="text-[10px] sm:text-sm text-center sm:mx-5 not-italic dark:text-white"
+              >
+                آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل- بن
+                بست شب بو
+              </address>
+            </div>
+            <div class="flex flex-col gap-4">
+              <div
+                class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+              >
+                <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                  <img
+                    src="./src/assets/icons/call-mobile.svg"
+                    alt="map"
+                    class="size-6 dark:hidden"
+                  />
+                  <img
+                    src="./src/assets/icons/call-mobile-dark.svg"
+                    alt="map"
+                    class="size-6 hidden dark:block"
+                  />
+                </div>
+                <div>
+                  <p class="text-[10px] sm:text-sm dark:text-white">
+                    تلفن پشتیبانی ۴۴۴۴۵۵۶۶ - ۰۲۱
+                  </p>
+                </div>
+              </div>
+              <div
+                class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+              >
+                <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                  <img
+                    src="./src/assets/icons/fax-mobile.svg"
+                    alt="map"
+                    class="size-6 dark:hidden"
+                  />
+                  <img
+                    src="./src/assets/icons/fax-mobile-dark.svg"
+                    alt="map"
+                    class="size-6 hidden dark:block"
+                  />
+                </div>
+                <div>
+                  <p class="text-[10px] sm:text-sm dark:text-white">
+                    فکس ۴۴۴۴۵۵۶۶ - ۰۲۱
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- desktop footer -->
+        <div
+          class="mt-14 justify-between hidden md:flex mb-16 mx-auto max-w-[90%]"
+        >
+          <div class="flex flex-col gap-5">
+            <div class="flex items-center gap-3">
+              <div>
+                <img
+                  src="./src/assets/icons/fax.svg"
+                  alt="fax"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="./src/assets/icons/fax-mobile-dark.svg"
+                  alt="fax"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-sm dark:text-white">فکس: ۴۴۴۴۵۵۶۶ - ۰۲۱</p>
+              </div>
+            </div>
+            <div class="flex items-center gap-3">
+              <div>
+                <img
+                  src="./src/assets/icons/call.svg"
+                  alt="call"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="./src/assets/icons/call-mobile-dark.svg"
+                  alt="call"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-sm dark:text-white">
+                  تلفن پشتیبانی: ۴۴۴۴۵۵۶۶ - ۰۲۱
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-3">
+              <div>
+                <img
+                  src="./src/assets/icons/map.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="./src/assets/icons/map-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-sm max-w-[289px] dark:text-white">
+                  آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل-
+                  بن بست شب بو
+                </p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="px-2 max-w-[328px] mx-auto">
+              <p
+                class="text-sm sm:text-center md:text-start font-bold dark:text-white"
+              >
+                با ما در ارتباط باش
+              </p>
+              <p
+                class="text-[12px] sm:text-center md:text-start mt-3 dark:text-white"
+              >
+                اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر
+                بشی.
+              </p>
+            </div>
+            <form
+              class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+            >
+              <input
+                type="email"
+                placeholder="ایمیل"
+                class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+              />
+              <button
+                type="submit"
+                class="bg-primary text-white px-4 my-1 rounded-lg"
+              >
+                ارسال
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="mt-8 mb-4">
+          <p
+            class="text-center text-xs md:text-sm text-[#666666] dark:text-[#DFDFDF]"
+          >
+            تمامی حقوق مادی و معنوی این سایت متعلق به کوئرا لیست می‌باشد.
+          </p>
+        </div>
+      </footer>
+    </main>
+    <script src="./src/theme.js"></script>
+  </body>
+</html>

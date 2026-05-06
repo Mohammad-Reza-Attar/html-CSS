@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کوئرا لیست | تماس با من</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2c7ef8", // <-- این خط رنگ primary رو تعریف می‌کنه
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <!-- Remove the codes inside body -->
+  <body class="container mx-auto dark:bg-[#040810]">
+    <header
+      class="flex justify-between p-5 lg:px-11 lg:w-[90%] md:mx-auto shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none"
+    >
+      <!-- منو موبایل -->
+      <img
+        src="../assets/icons/menu.svg"
+        alt="manu"
+        class="size-8 md:hidden dark:hidden"
+      />
+      <img
+        src="../assets/icons/menu-dark.svg"
+        alt="manu"
+        class="size-8 hidden dark:block dark:md:hidden"
+      />
+
+      <!-- لوگو و لینک‌ها -->
+      <div class="flex items-center">
+        <a href="/" class="text-xl font-semibold dark:text-white">کوئرا لیست</a>
+
+        <ul
+          class="hidden md:flex mr-14 md:mr-10 lg:mr-14 w-[349px] justify-between"
+        >
+          <li>
+            <a
+              href="/"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a
+              href="./about.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >درباره ما</a
+            >
+          </li>
+          <li>
+            <a
+              href="./contact.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >ارتباط با ما</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- دکمه‌ها -->
+      <div class="hidden md:flex items-center relative">
+        <button
+          class="ml-4 bg-[var(--primary)] px-6 py-2 rounded-md text-white cursor-pointer"
+        >
+          ورود به اپلیکیشن
+        </button>
+
+        <a
+          href="#popup"
+          class="border border-[#E3E3E3] dark:border-[#2F3132] p-2 rounded-sm"
+        >
+          <img
+            src="../assets/icons/toggle-theme.svg"
+            alt="darkmod"
+            class="border-[#000000] dark:hidden"
+          />
+          <img
+            src="../assets/icons/moon.svg"
+            alt="darkmod"
+            class="border-[#000000] hidden dark:block"
+          />
+        </a>
+
+        <!-- پاپ‌آپ -->
+        <div
+          id="popup"
+          class="hidden target:block absolute top-12 left-0 z-10 border border-[#EBEDEF] rounded-lg bg-white w-[240px] p-[22px] shadow-lg dark:bg-[#0B192D] dark:border-[#293242]"
+        >
+          <button
+            class="flex gap-2 items-center mb-4 cursor-pointer"
+            id="light-mode"
+          >
+            <img
+              src="../assets/icons/lightmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت روشن</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center my-4 cursor-pointer"
+            id="dark-mode"
+          >
+            <img
+              src="../assets/icons/darkmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت تاریک</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center mt-4 cursor-pointer"
+            id="system-mode"
+          >
+            <img
+              src="../assets/icons/toggle-theme.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">پیروی از دستگاه</p>
+          </button>
+        </div>
+        <!--پاپ آپ بسته شد-->
+      </div>
+
+      <!-- جای خالی در موبایل -->
+      <div class="md:hidden"></div>
+    </header>
+
+    <main>
+      <div
+        class="mt-8 lg:flex lg:max-w-[85%] mx-auto lg:px-8 lg:py-10 lg:border border-[#F5F6F8] lg:rounded-3xl lg:shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] dark:border-none dark:lg:bg-[#0B192D]"
+      >
+        <div class="lg:w-[50%] relative">
+          <div class="flex flex-col items-center lg:items-start mx-3">
+            <h1 class="text-2xl font-bold lg:text-4xl dark:text-white">
+              تماس با‌ من
+            </h1>
+            <p
+              class="text-sm lg:text-xl lg:text-[#6F7076] text-center lg:text-start mt-3 lg:mt-5 dark:text-[#DEDEDE]"
+            >
+              چیزی هست که بخوای ازم بپرسی؟ خوشحال میشم بتونم بهت کمکی کنم.
+            </p>
+          </div>
+
+          <!-- num and email desktop -->
+          <div class="mx-3">
+            <div class="hidden lg:flex gap-2 mt-14">
+              <img
+                src="../assets/icons/call-Vector.svg"
+                alt="call"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/call-vector-dark.svg"
+                alt="call"
+                class="size-6 hidden dark:block"
+              />
+              <p class="text-lg font-semibold dark:text-[#DEDEDE]">
+                09121234567
+              </p>
+            </div>
+            <div class="hidden lg:flex gap-2 mt-10">
+              <img
+                src="../assets/icons/email.svg"
+                alt="call"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/sms-dark.svg"
+                alt="call"
+                class="size-6 hidden dark:block"
+              />
+              <p class="text-lg font-semibold dark:text-[#DEDEDE]">
+                QueraList@gmail.com
+              </p>
+            </div>
+          </div>
+
+          <!-- desktop socialmedia -->
+          <div class="hidden lg:flex gap-8 absolute bottom-0">
+            <img
+              src="../assets/icons/github.svg"
+              alt="github"
+              class="size-8 dark:hidden"
+            />
+            <img
+              src="../assets/icons/github-dark.svg"
+              alt="github"
+              class="size-8 hidden dark:block"
+            />
+            <img
+              src="../assets/icons/twitter.svg"
+              alt="twitter"
+              class="size-8 dark:hidden"
+            />
+            <img
+              src="../assets/icons/twitter-dark.svg"
+              alt="twitter"
+              class="size-8 hidden dark:block"
+            />
+            <img
+              src="../assets/icons/linkedin.svg"
+              alt="linkedin"
+              class="size-8 dark:hidden"
+            />
+            <img
+              src="../assets/icons/linkedin-dark.svg"
+              alt="linkedin"
+              class="size-8 hidden dark:block"
+            />
+          </div>
+        </div>
+        <!-- line -->
+        <div
+          class="w-px bg-[#EBEDEF] max-h-[606px] items-center flex-1 hidden lg:block dark:bg-[#293242]"
+        ></div>
+
+        <!-- form -->
+        <div class="lg:w-[49.99%]">
+          <form
+            class="w-full mx-auto p-4 border border-[#F5F6F8] lg:border-none rounded-2xl max-w-[90%] shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none mt-8 lg:mt-0 dark:border-none dark:bg-[#0B192D]"
+          >
+            <div class="flex justify-center gap-3">
+              <div class="w-full">
+                <label
+                  for="name"
+                  class="text-xs lg:text-base font-semibold dark:text-white"
+                  >نام:</label
+                ><br />
+                <input
+                  type="text"
+                  name="name"
+                  id="name"
+                  placeholder="نام شما"
+                  class="outline-none bg-transparent border border-[#E6E6E6] w-full px-2 py-[11px] rounded-md text-xs font-semibold lg:text-base mt-1 dark:border-[#293242] dark:placeholder:text-[#6D7581] dark:text-white"
+                />
+              </div>
+              <div class="w-full">
+                <label
+                  for="last-name"
+                  class="text-xs lg:text-base font-semibold dark:text-white"
+                  >نام خانوادگی:</label
+                ><br />
+                <input
+                  type="text"
+                  name="last-name"
+                  id="last-name"
+                  placeholder="نام خانوادگی شما"
+                  class="outline-none bg-transparent border border-[#E6E6E6] w-full px-2 py-[11px] rounded-md text-xs font-semibold lg:text-base mt-1 dark:border-[#293242] dark:placeholder:text-[#6D7581] dark:text-white"
+                />
+              </div>
+            </div>
+            <div class="mt-3">
+              <label
+                for="email"
+                class="text-xs lg:text-base font-semibold dark:text-white"
+                >ایمیل:</label
+              ><br />
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="ایمیل"
+                class="w-full bg-transparent outline-none border border-[#E6E6E6] px-2 py-[11px] rounded-md text-xs font-semibold lg:text-base mt-1 dark:border-[#293242] dark:placeholder:text-[#6D7581] dark:text-white"
+              />
+            </div>
+            <div class="mt-3">
+              <label
+                for="phone"
+                class="text-xs lg:text-base font-semibold dark:text-white"
+                >شماره تماس:</label
+              ><br />
+              <input
+                type="tel"
+                name="phone"
+                id="phone"
+                placeholder="شماره تماس شما"
+                class="text-right bg-transparent w-full outline-none border border-[#E6E6E6] px-2 py-[11px] rounded-md text-xs font-semibold lg:text-base mt-1 dark:border-[#293242] dark:placeholder:text-[#6D7581] dark:text-white"
+              />
+            </div>
+            <div class="mt-3">
+              <label
+                for="massage"
+                class="text-xs lg:text-base font-semibold dark:text-white"
+                >متن پیام شما:</label
+              ><br />
+              <textarea
+                name="massage"
+                id="massage"
+                rows="6"
+                placeholder="متن پیام شما"
+                class="w-full bg-transparent resize-none outline-none border border-[#E6E6E6] px-2 py-[11px] rounded-md text-xs font-semibold lg:text-base mt-1 dark:border-[#293242] dark:placeholder:text-[#6D7581] dark:text-white"
+              ></textarea>
+            </div>
+            <button
+              type="submit"
+              class="bg-[var(--primary)] text-xs font-semibold lg:text-base text-white w-full rounded-lg py-3 mt-3 cursor-pointer"
+            >
+              ارسال پیام
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- mobile cards -->
+      <div class="lg:hidden flex gap-4 justify-center max-w-[90%] mx-auto mt-4">
+        <div
+          class="flex items-center gap-2 w-1/2 border border-[#F5F6F8] rounded-xl px-2 py-3 shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] dark:border-none dark:bg-[#0B192D]"
+        >
+          <div class="bg-[#F5FBFF] p-2 rounded-full">
+            <img src="../assets/icons/email.svg" alt="email" class="size-4" />
+          </div>
+          <div>
+            <p class="text-[10px] font-bold dark:text-white">ایمیل</p>
+            <span class="text-[10px] dark:text-white">QueraList@gmail.com</span>
+          </div>
+        </div>
+        <div
+          class="flex items-center gap-2 w-1/2 border border-[#F5F6F8] rounded-xl px-2 py-3 shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] dark:border-none dark:bg-[#0B192D]"
+        >
+          <div class="bg-[#F5FBFF] p-2 rounded-full">
+            <img
+              src="../assets/icons/call-Vector.svg"
+              alt="call"
+              class="size-4"
+            />
+          </div>
+          <div>
+            <p class="text-[10px] font-bold dark:text-white">تلفن</p>
+            <span class="text-[10px] dark:text-white">09121234567</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- mobile socialmedia -->
+      <div
+        class="lg:hidden flex justify-center gap-5 max-w-[90%] mt-3 mx-auto border border-[#F5F6F8] rounded-xl py-4 shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] dark:border-none dark:bg-[#0B192D]"
+      >
+        <div class="bg-[#F5FBFF] p-2 rounded-full">
+          <img src="../assets/icons/github.svg" alt="github" lass="size-4" />
+        </div>
+        <div class="bg-[#F5FBFF] p-2 rounded-full">
+          <img src="../assets/icons/twitter.svg" alt="twitter" lass="size-4" />
+        </div>
+        <div class="bg-[#F5FBFF] p-2 rounded-full">
+          <img src="../assets/icons/linkedin.svg" alt="github" class="size-4" />
+        </div>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="mt-14 max-w-[90%] mx-auto">
+      <div class="flex justify-center items-center gap-4 max-w-[573px] mx-auto">
+        <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+        <span class="text-base font-semibold text-[#141414] dark:text-white"
+          >کوئرا لیست</span
+        >
+        <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+      </div>
+
+      <!-- moblie fotter -->
+      <div class="md:hidden">
+        <div class="mt-8 px-2 max-w-[328px] mx-auto">
+          <p class="text-sm sm:text-center font-bold dark:text-white">
+            با ما در ارتباط باش
+          </p>
+          <p class="text-[12px] sm:text-center mt-3 dark:text-white">
+            اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر بشی.
+          </p>
+        </div>
+        <form
+          class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+        >
+          <input
+            type="email"
+            placeholder="ایمیل"
+            class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+          />
+          <button
+            type="submit"
+            class="bg-primary text-white px-4 my-1 rounded-lg"
+          >
+            ارسال
+          </button>
+        </form>
+        <div class="flex justify-center items-center mt-8 gap-4">
+          <div
+            class="flex flex-col items-center max-w-[156px] sm:max-w-[50%] border border-[#F5F6F8] p-6 sm: rounded-2xl dark:border-none dark:bg-[#081021]"
+          >
+            <div class="bg-[#F5FBFF] p-3 rounded-full mb-5 dark:bg-[#1B293C]">
+              <img
+                src="../assets/icons/map-mobile.svg"
+                alt="map"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/map-mobile-dark.svg"
+                alt="map"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <address
+              class="text-[10px] sm:text-sm text-center sm:mx-5 not-italic dark:text-white"
+            >
+              آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل- بن
+              بست شب بو
+            </address>
+          </div>
+          <div class="flex flex-col gap-4">
+            <div
+              class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+            >
+              <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                <img
+                  src="../assets/icons/call-mobile.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="../assets/icons/call-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-[10px] sm:text-sm dark:text-white">
+                  تلفن پشتیبانی ۴۴۴۴۵۵۶۶ - ۰۲۱
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+            >
+              <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                <img
+                  src="../assets/icons/fax-mobile.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="../assets/icons/fax-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-[10px] sm:text-sm dark:text-white">
+                  فکس ۴۴۴۴۵۵۶۶ - ۰۲۱
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- desktop footer -->
+      <div
+        class="mt-14 justify-between hidden md:flex mb-16 mx-auto max-w-[90%]"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <div>
+              <img
+                src="../assets/icons/fax.svg"
+                alt="fax"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/fax-mobile-dark.svg"
+                alt="fax"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm dark:text-white">فکس: ۴۴۴۴۵۵۶۶ - ۰۲۱</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div>
+              <img
+                src="../assets/icons/call.svg"
+                alt="call"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/call-mobile-dark.svg"
+                alt="call"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm dark:text-white">
+                تلفن پشتیبانی: ۴۴۴۴۵۵۶۶ - ۰۲۱
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div>
+              <img
+                src="../assets/icons/map.svg"
+                alt="map"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/map-mobile-dark.svg"
+                alt="map"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm max-w-[289px] dark:text-white">
+                آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل- بن
+                بست شب بو
+              </p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="px-2 max-w-[328px] mx-auto">
+            <p
+              class="text-sm sm:text-center md:text-start font-bold dark:text-white"
+            >
+              با ما در ارتباط باش
+            </p>
+            <p
+              class="text-[12px] sm:text-center md:text-start mt-3 dark:text-white"
+            >
+              اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر
+              بشی.
+            </p>
+          </div>
+          <form
+            class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+          >
+            <input
+              type="email"
+              placeholder="ایمیل"
+              class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+            />
+            <button
+              type="submit"
+              class="bg-primary text-white px-4 my-1 rounded-lg"
+            >
+              ارسال
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="mt-8 mb-4">
+        <p
+          class="text-center text-xs md:text-sm text-[#666666] dark:text-[#DFDFDF]"
+        >
+          تمامی حقوق مادی و معنوی این سایت متعلق به کوئرا لیست می‌باشد.
+        </p>
+      </div>
+    </footer>
+    <script src="../theme.js"></script>
+  </body>
+</html>

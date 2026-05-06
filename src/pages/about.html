@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>کوئرا لیست | درباره من</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#2c7ef8", // <-- این خط رنگ primary رو تعریف می‌کنه
+            },
+          },
+        },
+      };
+    </script>
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <!-- Remove the codes inside body -->
+  <body class="mx-auto dark:bg-[#040810]">
+    <header
+      class="flex justify-between p-5 lg:px-11 lg:w-[90%] md:mx-auto shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none"
+    >
+      <!-- منو موبایل -->
+      <img
+        src="../assets/icons/menu.svg"
+        alt="manu"
+        class="size-8 md:hidden dark:hidden"
+      />
+      <img
+        src="../assets/icons/menu-dark.svg"
+        alt="manu"
+        class="size-8 hidden dark:block dark:md:hidden"
+      />
+
+      <!-- لوگو و لینک‌ها -->
+      <div class="flex items-center">
+        <a href="/" class="text-xl font-semibold dark:text-white">کوئرا لیست</a>
+
+        <ul
+          class="hidden md:flex mr-14 md:mr-10 lg:mr-14 w-[349px] justify-between"
+        >
+          <li>
+            <a
+              href="/"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >صفحه اصلی</a
+            >
+          </li>
+          <li>
+            <a
+              href="./about.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >درباره ما</a
+            >
+          </li>
+          <li>
+            <a
+              href="./contact.html"
+              class="dark:text-white hover:text-primary dark:hover:text-primary"
+              >ارتباط با ما</a
+            >
+          </li>
+        </ul>
+      </div>
+
+      <!-- دکمه‌ها -->
+      <div class="hidden md:flex items-center relative">
+        <button
+          class="ml-4 bg-[var(--primary)] px-6 py-2 rounded-md text-white cursor-pointer"
+        >
+          ورود به اپلیکیشن
+        </button>
+
+        <a
+          href="#popup"
+          class="border border-[#E3E3E3] dark:border-[#2F3132] p-2 rounded-sm"
+        >
+          <img
+            src="../assets/icons/toggle-theme.svg"
+            alt="darkmod"
+            class="border-[#000000] dark:hidden"
+          />
+          <img
+            src="../assets/icons/moon.svg"
+            alt="darkmod"
+            class="border-[#000000] hidden dark:block"
+          />
+        </a>
+
+        <!-- پاپ‌آپ -->
+        <div
+          id="popup"
+          class="hidden target:block absolute top-12 left-0 z-10 border border-[#EBEDEF] rounded-lg bg-white w-[240px] p-[22px] shadow-lg dark:bg-[#0B192D] dark:border-[#293242]"
+        >
+          <button
+            class="flex gap-2 items-center mb-4 cursor-pointer"
+            id="light-mode"
+          >
+            <img
+              src="../assets/icons/lightmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت روشن</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center my-4 cursor-pointer"
+            id="dark-mode"
+          >
+            <img
+              src="../assets/icons/darkmod.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">حالت تاریک</p>
+          </button>
+          <div class="h-px bg-[#EBEDEF] flex-1 dark:bg-[#293242]"></div>
+          <button
+            class="flex gap-2 items-center mt-4 cursor-pointer"
+            id="system-mode"
+          >
+            <img
+              src="../assets/icons/toggle-theme.svg"
+              alt="lightmod"
+              class="size-6"
+            />
+            <p class="text-sm dark:text-white">پیروی از دستگاه</p>
+          </button>
+        </div>
+        <!--پاپ آپ بسته شد-->
+      </div>
+
+      <!-- جای خالی در موبایل -->
+      <div class="md:hidden"></div>
+    </header>
+
+    <!-- main -->
+
+    <main>
+      <div class="lg:flex mx-auto lg:gap-6 lg:w-[80%] mt-8 lg:my-24">
+        <!-- عکس موبایل -->
+        <div class="flex justify-center lg:hidden">
+          <img src="../assets/images/about.png" alt="about-piture" />
+        </div>
+        <!-- بخش درباره من -->
+        <div
+          class="flex flex-col items-center lg:items-start mt-5 lg:mt-0 mx-4 lg:mx-0 lg:w-1/2 lg:border lg:border-[#F5F6F8] rounded-3xl lg:shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:px-10 lg:py-8 md:max-w-[80%] md:mx-auto lg:max-w-none dark:border-none dark:lg:bg-[#0B192D]"
+        >
+          <h1 class="text-2xl lg:text-[40px] font-bold dark:text-white">
+            درباره من
+          </h1>
+          <h2
+            class="text-[28px] lg:text-[32px] text-[#575757] font-extrabold mt-3 dark:text-white"
+          >
+            محمد محمدی
+          </h2>
+          <div
+            class="mt-8 lg:mt-5 border border-[#F5F6F8] lg:border-none rounded-2xl p-4 lg:p-0 shadow-[0px_4px_63px_0px_rgba(0, 0, 0, 0.03)] lg:shadow-none dark:border-none dark:bg-[#0B192D]"
+          >
+            <p
+              class="text-center lg:text-start text-xs/[30px] text-[#444749] md:text-sm xl:text-lg dark:text-white"
+            >
+              کاربران اندروید می‌توانند اپلیکیشن کوئرالیست را از استورهای معتبر
+              اندروید دانلود نمایند. همچنین کاربران سیستم عامل اپل علاوه بر
+              دانلود نرم‌افزار از اپل‌استور می‌توانند از نسخه مبتنی بر وب آن
+              استفاده نمایند.<br class="hidden lg:block" />
+              کاربران اندروید می‌توانند اپلیکیشن کوئرالیست را از استورهای معتبر
+              اندروید دانلود نمایند. همچنین کاربران سیستم عامل اپل علاوه بر
+              دانلود نرم‌افزار از اپل‌استور می‌توانند از نسخه مبتنی بر وب آن
+              استفاده نمایند.<br />کاربران اندروید می‌توانند اپلیکیشن کوئرالیست
+              را از استورهای معتبر اندروید دانلود نمایند. همچنین کاربران سیستم
+              عامل اپل علاوه بر دانلود نرم‌افزار از اپل‌استور می‌توانند از نسخه
+              مبتنی بر وب آن استفاده نمایند.
+            </p>
+          </div>
+        </div>
+        <div
+          class="lg:w-1/2 lg:flex flex-col items-center md:max-w-[80%] mx-auto lg:max-w-none"
+        >
+          <!-- عکس دسکتاپ -->
+          <div>
+            <img
+              src="../assets/images/about-lg.png"
+              alt="about-piture"
+              class="hidden lg:block"
+            />
+          </div>
+          <!-- cards -->
+          <div
+            class="grid grid-cols-2 grid-rows-2 gap-4 lg:w-full lg:max-w-[548px] mx-4 lg:mx-0 mt-5 lg:border lg:border-[#F5F6F8] rounded-3xl lg:shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:p-8 dark:border-none dark:lg:bg-[#0B192D]"
+          >
+            <div
+              class="border border-[#F5F6F8] shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none rounded-2xl px-3 py-4 dark:border-none dark:bg-[#0E1E34]"
+            >
+              <p class="text-lg lg:text-[32px] font-bold dark:text-white">
+                1379
+              </p>
+              <p class="text-xs lg:text-lg mt-2 dark:text-white">سال تولد</p>
+            </div>
+            <div
+              class="border border-[#F5F6F8] shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none rounded-2xl px-3 py-4 dark:border-none dark:bg-[#0E1E34]"
+            >
+              <p class="text-lg lg:text-[32px] font-bold dark:text-white">
+                تهران
+              </p>
+              <p class="text-xs lg:text-lg mt-2 dark:text-white">محل زندگی</p>
+            </div>
+            <div
+              class="border border-[#F5F6F8] shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none rounded-2xl px-3 py-4 dark:border-none dark:bg-[#0E1E34]"
+            >
+              <p class="text-lg lg:text-[32px] font-bold dark:text-white">
+                3.5
+              </p>
+              <p class="text-xs lg:text-lg mt-2 dark:text-white">
+                سال تجربه کار
+              </p>
+            </div>
+            <div
+              class="border border-[#F5F6F8] shadow-[0_4px_18px_0px_rgba(24,72,144,0.06)] lg:shadow-none rounded-2xl px-3 py-4 dark:border-none dark:bg-[#0E1E34]"
+            >
+              <p class="text-lg lg:text-[32px] font-bold dark:text-white">
+                10+
+              </p>
+              <p class="text-xs lg:text-lg mt-2 dark:text-white">
+                مشارکت در پروژه‌
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!-- footer -->
+    <footer class="mt-14 max-w-[90%] mx-auto">
+      <div class="flex justify-center items-center gap-4 max-w-[573px] mx-auto">
+        <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+        <span class="text-base font-semibold text-[#141414] dark:text-white"
+          >کوئرا لیست</span
+        >
+        <div class="h-px bg-[#AFAFAF] flex-1 dark:bg-[#E9E9E9]"></div>
+      </div>
+
+      <!-- moblie fotter -->
+      <div class="md:hidden">
+        <div class="mt-8 px-2 max-w-[328px] mx-auto">
+          <p class="text-sm sm:text-center font-bold dark:text-white">
+            با ما در ارتباط باش
+          </p>
+          <p class="text-[12px] sm:text-center mt-3 dark:text-white">
+            اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر بشی.
+          </p>
+        </div>
+        <form
+          class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+        >
+          <input
+            type="email"
+            placeholder="ایمیل"
+            class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+          />
+          <button
+            type="submit"
+            class="bg-primary text-white px-4 my-1 rounded-lg"
+          >
+            ارسال
+          </button>
+        </form>
+        <div class="flex justify-center items-center mt-8 gap-4">
+          <div
+            class="flex flex-col items-center max-w-[156px] sm:max-w-[50%] border border-[#F5F6F8] p-6 sm: rounded-2xl dark:border-none dark:bg-[#081021]"
+          >
+            <div class="bg-[#F5FBFF] p-3 rounded-full mb-5 dark:bg-[#1B293C]">
+              <img
+                src="../assets/icons/map-mobile.svg"
+                alt="map"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/map-mobile-dark.svg"
+                alt="map"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <address
+              class="text-[10px] sm:text-sm text-center sm:mx-5 not-italic dark:text-white"
+            >
+              آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل- بن
+              بست شب بو
+            </address>
+          </div>
+          <div class="flex flex-col gap-4">
+            <div
+              class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+            >
+              <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                <img
+                  src="../assets/icons/call-mobile.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="../assets/icons/call-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-[10px] sm:text-sm dark:text-white">
+                  تلفن پشتیبانی ۴۴۴۴۵۵۶۶ - ۰۲۱
+                </p>
+              </div>
+            </div>
+            <div
+              class="flex items-center gap-2 px-3 py-4 border rounded-2xl border-[#F5F6F8] dark:border-none dark:bg-[#081021]"
+            >
+              <div class="bg-[#F5FBFF] p-3 rounded-full dark:bg-[#1B293C]">
+                <img
+                  src="../assets/icons/fax-mobile.svg"
+                  alt="map"
+                  class="size-6 dark:hidden"
+                />
+                <img
+                  src="../assets/icons/fax-mobile-dark.svg"
+                  alt="map"
+                  class="size-6 hidden dark:block"
+                />
+              </div>
+              <div>
+                <p class="text-[10px] sm:text-sm dark:text-white">
+                  فکس ۴۴۴۴۵۵۶۶ - ۰۲۱
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- desktop footer -->
+      <div
+        class="mt-14 justify-between hidden md:flex mb-16 mx-auto max-w-[90%]"
+      >
+        <div class="flex flex-col gap-5">
+          <div class="flex items-center gap-3">
+            <div>
+              <img
+                src="../assets/icons/fax.svg"
+                alt="fax"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/fax-mobile-dark.svg"
+                alt="fax"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm dark:text-white">فکس: ۴۴۴۴۵۵۶۶ - ۰۲۱</p>
+            </div>
+          </div>
+          <div class="flex items-center gap-3">
+            <div>
+              <img
+                src="../assets/icons/call.svg"
+                alt="call"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/call-mobile-dark.svg"
+                alt="call"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm dark:text-white">
+                تلفن پشتیبانی: ۴۴۴۴۵۵۶۶ - ۰۲۱
+              </p>
+            </div>
+          </div>
+          <div class="flex gap-3">
+            <div>
+              <img
+                src="../assets/icons/map.svg"
+                alt="map"
+                class="size-6 dark:hidden"
+              />
+              <img
+                src="../assets/icons/map-mobile-dark.svg"
+                alt="map"
+                class="size-6 hidden dark:block"
+              />
+            </div>
+            <div>
+              <p class="text-sm max-w-[289px] dark:text-white">
+                آدرس دفتر مرکزی: پونک - خیابان اشرفی اصفهانی - خیابان صبحدل- بن
+                بست شب بو
+              </p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <div class="px-2 max-w-[328px] mx-auto">
+            <p
+              class="text-sm sm:text-center md:text-start font-bold dark:text-white"
+            >
+              با ما در ارتباط باش
+            </p>
+            <p
+              class="text-[12px] sm:text-center md:text-start mt-3 dark:text-white"
+            >
+              اگه میخوای اولین نفری باشی که از فیچرهای جدید و تخفیفات با خبر
+              بشی.
+            </p>
+          </div>
+          <form
+            class="flex justify-between max-w-[335px] mx-auto border border-[#A1A1A1] pl-2 rounded-[10px] mt-6"
+          >
+            <input
+              type="email"
+              placeholder="ایمیل"
+              class="w-[100%] bg-transparent focus:outline-none p-3 dark:placeholder:text-[#BCBCBC] dark:text-white"
+            />
+            <button
+              type="submit"
+              class="bg-primary text-white px-4 my-1 rounded-lg"
+            >
+              ارسال
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="mt-8 mb-4">
+        <p
+          class="text-center text-xs md:text-sm text-[#666666] dark:text-[#DFDFDF]"
+        >
+          تمامی حقوق مادی و معنوی این سایت متعلق به کوئرا لیست می‌باشد.
+        </p>
+      </div>
+    </footer>
+    <script src="../theme.js"></script>
+  </body>
+</html>

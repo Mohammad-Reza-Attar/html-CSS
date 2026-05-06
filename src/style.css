@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "YekanBakh";
+  src: url(./assets/fonts/yekan-bakh/YekanBakh-Regular.woff2);
+  font-weight: 400;
+}
+@font-face {
+  font-family: "YekanBakh";
+  src: url(./assets/fonts/yekan-bakh/YekanBakh-SemiBold.woff2);
+  font-weight: 600;
+}
+@font-face {
+  font-family: "YekanBakh";
+  src: url(./assets/fonts/yekan-bakh/YekanBakh-Bold.woff2);
+  font-weight: 700;
+}
+@font-face {
+  font-family: "YekanBakh";
+  src: url(./assets/fonts/yekan-bakh/YekanBakh-Black.woff2);
+  font-weight: 900;
+}
+@font-face {
+  font-family: "Kalameh";
+  src: url(./assets/fonts/kalameh/Kalameh-Regular.woff2);
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Kalameh";
+  src: url(./assets/fonts/kalameh/Kalameh-Bold.woff2);
+  font-weight: 700;
+}
+
+:root  {
+    /* Primary colors */
+    --primary:#2C7EF8;
+    --primary-hover-light: #075CD9;
+    --on-primary-light : #FFFFFF;
+
+    /* Background and surface colors */
+    --background-light: #FFFFFF;
+    --on-background-light: #191C1E;
+    --surface-light: #FFFFFF;
+
+    /* Neutral colors */
+    --neutral-50: #000000;
+    --neutral-100: #323233;
+    --neutral-200: #646466;
+    --neutral-300: #7D7D7F;
+    --neutral-400: #AFAEB2;
+    --neutral-500: #C8C7CB;
+    --neutral-600: #E1E0E5;
+    --neutral-700: #E1E0E5;
+    --neutral-800: #F5F6F8;
+    --neutral-900: #FEFEFE;
+    --neutral-1000: #FFFFFF;
+
+    /* semantic colors */
+    --Errors: #E63946;
+    --Success: #90F677;
+}
+
+* {
+  font-family: "YekanBakh";
+}
